@@ -395,7 +395,7 @@ class _SocialUserNewAccountState extends State<SocialUserNewAccount> {
                                               padding:
                                                   EdgeInsets.only(top: 1.h),
                                               child: Text(
-                                                  "Now allmost everything is prepared to link your DTube account. We just need a password to encrypt your private key and save it securely to our database.",
+                                                  "Now almost everything is prepared to link your DTube account. We just need a password to encrypt your private key and save it securely to our database.",
                                                   style: Theme.of(context)
                                                       .textTheme
                                                       .bodyText1),
@@ -1121,7 +1121,7 @@ class _SocialUserNewAccountState extends State<SocialUserNewAccount> {
                                       Padding(
                                         padding: EdgeInsets.only(top: 1.h),
                                         child: Text(
-                                            "Now allmost everything is prepared to create your new DTube account. We just need a password to encrypt your private key and save it securely to our database.",
+                                            "Now almost everything is prepared to create your new DTube account. We just need a password to encrypt your private key and save it securely to our database.",
                                             style: Theme.of(context)
                                                 .textTheme
                                                 .bodyText1),

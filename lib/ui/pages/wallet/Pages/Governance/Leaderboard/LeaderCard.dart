@@ -115,7 +115,7 @@ class _LeaderCardState extends State<LeaderCard>
                 ],
               ),
               BlocProvider(
-                // gets its own tranactionbloc to avoid spamming snackbars
+                // gets its own transactionbloc to avoid spamming snackbars
                 create: (context) =>
                     TransactionBloc(repository: TransactionRepositoryImpl()),
                 child: VoteButton(

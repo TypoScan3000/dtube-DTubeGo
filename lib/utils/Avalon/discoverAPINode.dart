@@ -29,7 +29,7 @@ Future<String> discoverAPINode() async {
                 milliseconds:
                     APINodeConfig.nodeDescoveryTimeout.inMilliseconds *
                         _retries), onTimeout: () {
-          // timeout occured
+          // timeout occurred
           return http.Response('Error', 500);
         });
 

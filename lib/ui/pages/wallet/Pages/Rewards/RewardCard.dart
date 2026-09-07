@@ -171,7 +171,7 @@ class _RewardCardState extends State<RewardCard>
                     )
                   : timestampGreater7Days(widget.reward.ts)
                       ? BlocProvider(
-                          // gets its own tranactionbloc to avoid spamming snackbars
+                          // gets its own transactionbloc to avoid spamming snackbars
                           create: (context) => TransactionBloc(
                               repository: TransactionRepositoryImpl()),
                           child: FittedBox(

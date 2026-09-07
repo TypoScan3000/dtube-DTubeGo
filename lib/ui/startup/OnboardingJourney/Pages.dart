@@ -25,7 +25,7 @@ List<PageContent> pageList = [
   new PageContent(
     title: "The Meaning of DTube",
     description:
-        "The name DTube comes from D(ecentralized) Tube. The underlaying Avalon blockchain is a decentralized system which is managed, maintained and developed by various different persons around the globe.",
+        "The name DTube comes from D(ecentralized) Tube. The underlying Avalon blockchain is a decentralized system which is managed, maintained and developed by various different persons around the globe.",
     assetImage: "assets/gifs/hovering_network.gif",
   ),
   new PageContent(
